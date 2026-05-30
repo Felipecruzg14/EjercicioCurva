@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EjercicioCurva.vcxproj" Id="cc500026-e36b-4405-8662-d2bc56e339bb" />
+</Solution>
